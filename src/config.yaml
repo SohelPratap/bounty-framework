@@ -1,0 +1,4 @@
+tools:
+  crtsh: true
+  chaos: false
+  amass: true
